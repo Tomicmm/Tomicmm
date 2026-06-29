@@ -1,71 +1,130 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Tomas+%F0%9F%91%8B;Electronics+%26+Embedded+Systems;Line+Following+Robot+Builder;Always+learning%2C+always+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=🤖+ALFONSOO;Line+Following+Robot;LNR+Competition+2025;ESP32+%7C+PID+Control+%7C+3D+Printed" alt="Typing SVG" />
+
+<br/>
+
+![Status](https://img.shields.io/badge/Status-En%20desarrollo-yellow?style=for-the-badge)
+![Competition](https://img.shields.io/badge/Competencia-LNR%20Argentina-blue?style=for-the-badge)
+![MCU](https://img.shields.io/badge/MCU-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![License](https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge)
+
+<br/>
+
+```
+╔══════════════════════════════════════════════════════╗
+║        🏁  ALFONSOO — Robot Seguidor de Línea  🏁    ║
+║         Competencia LNR Argentina · ESP32 · PID      ║
+╚══════════════════════════════════════════════════════╝
+```
 
 </div>
 
 ---
 
-## 👤 About me / Sobre mí
+## 📌 Descripción / Description
 
-**EN** — 18 y/o electronics student at EEST N°5 Temperley (6th year). I build embedded systems, robots, and analog circuits. Currently developing a PID-controlled line following robot for the LNR competition.
+<img align="right" width="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXZsanN3ZWtieXB4a3N5Y2JlNWU0ZmJxeGN5OHViMXUwZ3NkZnBoNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif"/>
 
-**ES** — Estudiante de electrónica en EEST N°5 Temperley (6to año). Construyo sistemas embebidos, robots y circuitos analógicos. Actualmente desarrollando un robot seguidor de línea con control PID para la competencia LNR.
+**ES** — ALFONSOO es un robot autónomo seguidor de línea diseñado y construido para competir en la **Liga Nacional de Robótica (LNR)**. El proyecto abarca diseño electrónico, programación con control PID y chasis impreso en 3D.
+
+**EN** — ALFONSOO is an autonomous line-following robot designed and built to compete in the **Liga Nacional de Robótica (LNR)**. The project covers electronic design, PID control programming, and a fully 3D-printed chassis.
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6600?style=for-the-badge&logo=autodesk&logoColor=white)
 
 </div>
 
 ---
 
-## 🤖 Featured Project / Proyecto Destacado
+## 📂 Estructura del Repositorio / Repo Structure
 
-### Line Following Robot — LNR Competition
-
-**EN** — A PID-controlled autonomous robot designed to follow a line track at high speed. Built with IR sensors, custom PCB, and tuned PID constants for competitive performance.
-
-**ES** — Robot autónomo con control PID diseñado para seguir una pista a alta velocidad. Construido con sensores IR, PCB personalizada y constantes PID ajustadas para rendimiento competitivo.
-
-| Feature | Detail |
-|---------|--------|
-| 🧠 Control | PID (Kp, Ki, Kd tuned) |
-| 📡 Sensors | IR array |
-| ⚙️ MCU | Arduino / ESP32 |
-| 🏁 Competition | LNR Argentina |
+```
+📦 ALFONSOO
+ ┣ 🔧 HARDWARE
+ ┃   ┣ Esquemas de conexión
+ ┃   ┣ Lista de componentes (BOM)
+ ┃   └── PCB / Pinout ESP32
+ ┃
+ ┣ 💻 SOFTWARE
+ ┃   ┣ main.cpp (loop principal)
+ ┃   ┣ pid.cpp (control PID)
+ ┃   └── config.h (parámetros Kp · Ki · Kd)
+ ┃
+ ┣ 🖨️ CHASIS 3D
+ ┃   ┣ Archivos .STL
+ ┃   ┣ Archivos .F3D / .STEP
+ ┃   └── Fotos del chasis
+ ┃
+ ┗ 📚 LIBRERIAS
+     └── Dependencias del proyecto
+```
 
 ---
 
-## 📊 GitHub Stats
+## 🧠 Control PID
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Tomicmm&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tomicmm&layout=compact&theme=github_dark&hide_border=true" />
+| Parámetro | Descripción | Efecto |
+|-----------|-------------|--------|
+| **Kp** | Proporcional | Respuesta inmediata al error |
+| **Ki** | Integral | Corrección de error acumulado |
+| **Kd** | Derivativo | Suaviza oscilaciones |
+
+```
+Error = Setpoint - Posición sensores IR
+Output = Kp·e + Ki·∫e·dt + Kd·(de/dt)
+```
 
 </div>
 
 ---
 
-## 📫 Contact / Contacto
+## 👨‍💻 Equipo / Team
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Tomicmm-181717?style=for-the-badge&logo=github)](https://github.com/Tomicmm)
+| 👤 | Nombre | Rol |
+|----|--------|-----|
+| ⚡ | **Tomás Colicchia** | Electrónica & Programación |
+| 🖨️ | **Santiago Avalos** | Chasis 3D & Diseño |
+| 🔩 | **Dante Bollo** | Hardware & Ensamble |
+
+</div>
+
+---
+
+## 📊 Estado del Proyecto / Project Status
+
+<div align="center">
+
+| Módulo | Estado |
+|--------|--------|
+| 🔧 Hardware | ![](https://img.shields.io/badge/-En%20progreso-yellow) |
+| 💻 Software PID | ![](https://img.shields.io/badge/-En%20progreso-yellow) |
+| 🖨️ Chasis 3D | ![](https://img.shields.io/badge/-En%20progreso-yellow) |
+| 🏁 Competencia LNR | ![](https://img.shields.io/badge/-Próximamente-blue) |
 
 </div>
 
 ---
 
 <div align="center">
-<sub>⚡ Built with circuits, code, and caffeine / Construido con circuitos, código y cafeína</sub>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=2000&color=58A6FF&center=true&vCenter=true&width=500&lines=Construido+con+circuitos%2C+código+y+café+☕;Built+with+circuits%2C+code+and+coffee+☕" alt="footer" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Tomicmm-181717?style=flat-square&logo=github)](https://github.com/Tomicmm)
+
 </div>
 
